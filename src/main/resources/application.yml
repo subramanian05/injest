@@ -1,0 +1,9 @@
+server:
+  port: 8080
+
+opensearch:
+  host: "YOUR-OPENSEARCH-ENDPOINT"
+  port: 443
+  scheme: https
+  username: "MASTER_USERNAME"
+  password: "MASTER_PASSWORD"
